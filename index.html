@@ -144,6 +144,64 @@ footer .note{border-top:1px solid rgba(255,255,255,.12);padding-top:18px;font-si
 .steps span{color:var(--mut);font-size:15px}
 .more{display:none}
 .more.on{display:block}
+
+/* ---------- Hero A: dark, arch portrait (relationships) */
+.hA{position:relative;overflow:hidden;color:#fff;background:radial-gradient(700px 500px at 80% 20%,rgba(212,162,76,.28),rgba(212,162,76,0) 60%),radial-gradient(900px 600px at 0% 100%,rgba(169,205,176,.14),rgba(0,0,0,0) 60%),linear-gradient(150deg,#3A1556 0%,#24102F 100%)}
+.hA .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center;padding-top:84px;padding-bottom:96px}
+.hA h1{color:#fff;font-size:clamp(44px,6.2vw,76px)}.hA h1 em{color:var(--gold2)}
+.hA .kick{color:var(--gold2)}.hA .lead{color:#E3D3EE;margin:22px 0 32px}
+.hA .btn-p{background:var(--gold);color:#24102F;box-shadow:0 12px 30px rgba(212,162,76,.35)}.hA .btn-p:hover{background:#e3b35c}
+.hA .btn-g{background:transparent;color:#fff;border-color:rgba(255,255,255,.35)}.hA .btn-g:hover{border-color:#fff}
+.hA .trust span{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.18);color:#F3E7FA}
+.arch{position:relative;justify-self:center;width:min(400px,78vw)}
+.arch img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:center 30%;border-radius:220px 220px 28px 28px;box-shadow:0 40px 80px rgba(0,0,0,.45)}
+.arch::before{content:"";position:absolute;inset:-16px -16px 30px 30px;border:2px solid rgba(243,213,154,.55);border-radius:230px 230px 32px 32px;z-index:-0;pointer-events:none}
+.flag{position:absolute;display:flex;align-items:center;gap:10px;background:#fff;color:var(--ink);border-radius:16px;padding:12px 16px;font-weight:700;font-size:14px;box-shadow:0 18px 40px rgba(0,0,0,.3);animation:bob 6s ease-in-out infinite}
+.flag i{width:28px;height:28px;border-radius:9px;display:flex;align-items:center;justify-content:center;font-style:normal;font-size:15px}
+.flag.g i{background:#DDEEDF;color:#2D5A36}.flag.r i{background:#F8DCE0;color:#9B2C3B}
+.flag.f1{top:12%;left:-18%}.flag.f2{top:46%;right:-14%;animation-delay:-2s}.flag.f3{bottom:9%;left:-10%;animation-delay:-4s}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+@media(max-width:860px){.hA .wrap{grid-template-columns:1fr;padding-top:52px;gap:56px}.flag.f1{left:-4%}.flag.f2{right:-4%}.flag.f3{left:0}}
+/* ---------- Hero B: centered, calm (healing) */
+.hB{position:relative;overflow:hidden;text-align:center;background:linear-gradient(180deg,#EEF6EF 0%,#F4EEF9 70%,#fff 100%)}
+.hB .blob{position:absolute;border-radius:50%;filter:blur(60px);opacity:.55;animation:drift 16s ease-in-out infinite}
+.hB .b1{width:420px;height:420px;background:#CFE6D3;top:-120px;left:-80px}.hB .b2{width:460px;height:460px;background:#E6D6F5;top:40px;right:-140px;animation-delay:-6s}.hB .b3{width:300px;height:300px;background:#F6E3BE;bottom:-120px;left:40%;animation-delay:-10s}
+@keyframes drift{0%,100%{transform:translate(0,0)}50%{transform:translate(30px,24px)}}
+.hB .wrap{position:relative;padding-top:72px;padding-bottom:84px;max-width:900px}
+.ava{position:relative;width:132px;height:132px;margin:0 auto 22px}
+.ava img{width:132px;height:132px;border-radius:50%;object-fit:cover;border:5px solid #fff;box-shadow:0 16px 40px rgba(46,18,67,.2)}
+.ava::after{content:"";position:absolute;inset:-10px;border-radius:50%;border:2px solid rgba(110,170,122,.55);animation:ring 3.2s ease-out infinite}
+@keyframes ring{0%{transform:scale(.92);opacity:1}100%{transform:scale(1.22);opacity:0}}
+.hello{display:inline-flex;gap:10px;align-items:center;background:#fff;border:1px solid #E3EDE4;border-radius:999px;padding:8px 18px;font-size:14px;font-weight:600;color:#2D5A36;margin-bottom:22px}
+.hello b{width:8px;height:8px;border-radius:50%;background:#5FA56E;box-shadow:0 0 0 4px rgba(95,165,110,.18)}
+.hB h1{font-size:clamp(44px,6.6vw,80px)}.hB .lead{margin:22px auto 32px;max-width:680px}
+.hB .cta{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
+.feel{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:52px}
+.feel a{display:block;text-decoration:none;background:rgba(255,255,255,.75);backdrop-filter:blur(8px);border:1px solid #fff;border-radius:20px;padding:20px 16px;text-align:left;transition:transform .2s,box-shadow .2s}
+.feel a:hover{transform:translateY(-4px);box-shadow:0 16px 36px rgba(46,18,67,.12)}
+.feel b{display:block;font-family:'DM Serif Display',serif;font-weight:400;font-size:22px;color:var(--plum2)}
+.feel span{font-size:14px;color:var(--mut)}
+@media(max-width:760px){.feel{grid-template-columns:1fr 1fr}}
+/* ---------- Hero C: editorial, warm (growth) */
+.hC{position:relative;overflow:hidden;background:#FBF3EA}
+.hC .wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:64px;align-items:center;padding-top:80px;padding-bottom:90px}
+.hC h1{font-size:clamp(48px,7vw,92px);line-height:1}.hC h1 em{color:#B07A1E}
+.hC .kick{color:#7B4A9E}.hC .lead{margin:24px 0 32px}
+.nums{display:flex;flex-wrap:wrap;gap:0;margin-top:40px;border-top:1px solid #EADCCB;padding-top:26px}
+.nums div{padding-right:34px;margin-right:34px;border-right:1px solid #EADCCB}.nums div:last-child{border:0;margin:0;padding:0}
+.nums b{display:block;font-family:'DM Serif Display',serif;font-weight:400;font-size:40px;color:var(--plum);line-height:1}
+.nums span{font-size:13px;color:var(--mut);font-weight:600;letter-spacing:.04em}
+.frame{position:relative;justify-self:center;width:min(380px,78vw)}
+.frame::before{content:"";position:absolute;inset:28px -28px -28px 28px;background:#CFE3D2;border-radius:32px}
+.frame img{position:relative;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:center 28%;border-radius:32px;box-shadow:0 30px 60px rgba(46,18,67,.2)}
+.qcard{position:absolute;left:-60px;bottom:-34px;max-width:270px;background:#fff;border-radius:20px;padding:20px 22px;box-shadow:0 20px 44px rgba(46,18,67,.18);font-family:'DM Serif Display',serif;font-size:20px;line-height:1.25;color:var(--plum2)}
+.qcard small{display:block;margin-top:10px;font-family:Inter,sans-serif;font-size:11px;font-weight:700;letter-spacing:.14em;color:#B07A1E}
+.spark{position:absolute;top:-22px;right:-18px;width:64px;height:64px;color:var(--gold);animation:spin 18s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media(max-width:860px){.hC .wrap{grid-template-columns:1fr;padding-top:52px;gap:70px}.qcard{left:-6px}}
+@media(prefers-reduced-motion:reduce){.flag,.hB .blob,.ava::after,.spark{animation:none}}
+
+@media(max-width:560px){.nums{display:grid;grid-template-columns:repeat(3,1fr)}.nums div{padding:0 8px 0 0;margin:0 8px 0 0}.nums b{font-size:30px}.nums span{font-size:12px}.hello{font-size:13px}}
 </style>
 <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "Person", "name": "Dr. Fulivia Cannady", "alternateName": "Dr. Liv", "honorificSuffix": "PhD, LPC", "jobTitle": "Licensed Professional Counselor", "description": "Licensed Professional Counselor and YouTube educator sharing practical guidance on relationships, healing and mental health.", "worksFor": {"@type": "Organization", "name": "New Insight Counseling & Consultation Services, LLC"}, "address": {"@type": "PostalAddress", "addressLocality": "Clinton", "addressRegion": "MS", "addressCountry": "US"}, "knowsAbout": ["Relationships", "Healthy relationships", "Emotional healing", "Narcissistic abuse recovery", "Stress", "Depression", "Self-growth", "Mental health"], "image": "drliv.jpg", "sameAs": ["https://www.youtube.com/@livwithnewinsight", "https://www.instagram.com/newinsightcounseling", "https://www.tiktok.com/@livwithnewinsight"]}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I know if my relationship is healthy?", "acceptedAnswer": {"@type": "Answer", "text": "Healthy relationships are built on consistency, respect, honest communication, emotional safety and effort from both people. Dr. Liv explains each of these signs in “This Is What Healthy Relationships Look Like.”"}}, {"@type": "Question", "name": "Why is it so hard to leave an unhealthy relationship?", "acceptedAnswer": {"@type": "Answer", "text": "Fear of being alone, the time already invested, comfort and hoping a partner will change can all keep people stuck. Dr. Liv walks through nine of these hidden reasons and how to start choosing yourself."}}, {"@type": "Question", "name": "What are signs of a covert narcissist?", "acceptedAnswer": {"@type": "Answer", "text": "Covert narcissism is often quiet: subtle put-downs, playing the victim, withholding and making you doubt yourself. Dr. Liv’s narcissism videos explain these patterns and why they leave you feeling drained."}}, {"@type": "Question", "name": "Why do I keep going back to my ex?", "acceptedAnswer": {"@type": "Answer", "text": "Familiarity, loneliness, hope and unfinished emotions can pull you back. Recognizing the pattern is the first step to breaking it."}}, {"@type": "Question", "name": "Can a relationship change if only one person is trying?", "acceptedAnswer": {"@type": "Answer", "text": "Lasting change needs effort from both people. You can grow and set boundaries, but you cannot do the work for someone who is not willing to do it for themselves."}}]}]</script>
 </head>
@@ -154,11 +212,12 @@ footer .note{border-top:1px solid rgba(255,255,255,.12);padding-top:18px;font-si
 <a class="btn btn-p" href="https://www.youtube.com/@livwithnewinsight?sub_confirmation=1" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.8 15.1V8.9l5.8 3.1z"/></svg>Subscribe</a>
 </div></header>
 <main id="top">
-<section class="hero" style="padding:0"><div class="wrap">
-<div class="reveal"><span class="kick">Relationships · Healthy love · Narcissism awareness</span><h1>Love that feels <em>safe</em>, not confusing</h1><p class="lead">Practical, compassionate relationship guidance from Dr. Liv, a licensed counselor with more than 15 years of experience. Learn to recognize healthy love, spot manipulation, walk away from what hurts you and choose yourself without guilt.</p>
-<div class="cta"><a class="btn btn-p" href="#videos">Watch the videos</a><a class="btn btn-g" href="https://www.youtube.com/@livwithnewinsight?sub_confirmation=1" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.8 15.1V8.9l5.8 3.1z"/></svg>Subscribe on YouTube</a></div>
-<div class="trust"><span>Licensed Professional Counselor</span><span>PhD</span><span>15+ years helping clients</span><span>600+ videos</span></div></div>
-<div class="portrait reveal"><img src="drliv.jpg" alt="Dr. Fulivia Cannady (Dr. Liv), PhD, Licensed Professional Counselor" width="420" height="420" fetchpriority="high"><div class="badge"><b>12K+</b><span>YouTube<br>subscribers</span></div></div>
+<section class="hA"><div class="wrap">
+<div class="reveal"><span class="kick">Relationships · Healthy love · Narcissism awareness</span><h1>Love that feels <em>safe</em>, not confusing</h1><p class="lead">Practical, compassionate relationship guidance from Dr. Liv, a licensed counselor with more than 15 years of experience. Learn to recognize healthy love, spot manipulation and choose yourself without guilt.</p>
+<div class="cta" style="display:flex;flex-wrap:wrap;gap:14px"><a class="btn btn-p" href="#videos">Watch the videos</a><a class="btn btn-g" href="https://www.youtube.com/@livwithnewinsight?sub_confirmation=1" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.8 15.1V8.9l5.8 3.1z"/></svg>Subscribe on YouTube</a></div>
+<div class="trust"><span>Licensed Professional Counselor</span><span>PhD</span><span>15+ years</span><span>600+ videos</span></div></div>
+<div class="arch reveal"><img src="drliv.jpg" alt="Dr. Fulivia Cannady (Dr. Liv), PhD, Licensed Professional Counselor" width="400" height="500" fetchpriority="high">
+<div class="flag g f1"><i>&#10003;</i>Emotionally safe</div><div class="flag r f2"><i>&#9873;</i>Mixed signals</div><div class="flag g f3"><i>&#10003;</i>Effort from both sides</div></div>
 </div></section><section id="topics"><div class="wrap"><div class="head center reveal"><span class="kick">What you’ll learn here</span><h2>From confusion to <em>clarity</em></h2></div><div class="grid g4"><div class="card reveal"><div class="ic">💚</div><h3>Green flags</h3><p>What healthy, secure love actually looks like day to day.</p></div><div class="card reveal"><div class="ic">🚩</div><h3>Red flags</h3><p>Patterns that keep hurting you, and why they feel so familiar.</p></div><div class="card reveal"><div class="ic">🎭</div><h3>Narcissism awareness</h3><p>Covert tactics, devaluing and why it leaves you so drained.</p></div><div class="card reveal"><div class="ic">🚪</div><h3>Letting go</h3><p>Why it’s so hard to walk away, and how to choose yourself.</p></div></div></div></section><section id="about"><div class="wrap split">
 <img class="about-img reveal" src="drliv.jpg" alt="Dr. Fulivia Cannady, PhD, LPC, known as Dr. Liv" loading="lazy" width="440" height="550">
 <div class="reveal"><span class="kick">About Dr. Liv</span><h2>A licensed counselor who <em>explains it clearly</em></h2>
@@ -185,12 +244,11 @@ footer .note{border-top:1px solid rgba(255,255,255,.12);padding-top:18px;font-si
 <p class="note">The videos and information on this page are for education and support. They are not a substitute for therapy, diagnosis or medical care. If you are in crisis in the United States, call or text 988 to reach the Suicide and Crisis Lifeline, available 24/7. &copy; <span id="y"></span> Dr. Liv, New Insight Counseling &amp; Consultation Services, LLC.</p>
 </div></footer>
 <script>
-/* After publishing all three pages, paste their live links here so the pages link to each other.
-   Leave a link empty ('') and its card stays hidden. */
+/* Live links to all three pages. A page never shows a card for itself. */
 window.DRLIV_PAGES = {
-  relationships: '',
-  healing: '',
-  growth: ''
+  relationships: 'https://drliv1.github.io/',
+  healing: 'https://drliv.starnetsecuriti.workers.dev/',
+  growth: 'https://drliv.netlify.app/'
 };
 </script>
 <script>
